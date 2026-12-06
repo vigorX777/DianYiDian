@@ -10,3 +10,7 @@ DerivedData/
 *.dSYM.zip
 *.dSYM
 *.log
+*.swiftmodule
+*.swiftdoc
+*.swiftsourceinfo
+*.abi.json
